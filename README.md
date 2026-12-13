@@ -16,10 +16,17 @@ These days I'm exploring distributed systems, end-to-end type safety, and AI wor
 
 **160,000+ VS Code extension installs · 2 npm packages · open-source maintainer**
 
-### Things I've Shipped
+### Currently Building
 
-**OpenCode Efficient Agent** — An AI coding-agent plugin that picks a free model that can actually handle the prompt — and never quietly upgrades you to a paid one.<br/>
-`TypeScript` `OpenCode plugin API` `npm` · [npm](https://www.npmjs.com/package/opencode-efficient-agent) · [Source](https://github.com/dev-himel-0o0/opencode-efficient-agent)
+> **OpenCode Efficient Agent** — because your AI agent shouldn't burn your budget by accident.
+
+It reads each prompt, checks what the task actually needs, and routes it to a free model that can keep up — tools, images, reasoning variants, and all. If nothing fits, it tells you instead of quietly picking a paid model.
+
+**The fun part:** making the cheap path the correct path.
+
+`opencode plugin add opencode-efficient-agent` · [npm](https://www.npmjs.com/package/opencode-efficient-agent) · [Source](https://github.com/dev-himel-0o0/opencode-efficient-agent)
+
+### Things I've Shipped
 
 **CrowdPass API** — A ticketing backend for community events: JWT auth, attendee/organizer roles, seat inventory, and booking rules that keep the numbers honest. Live on Vercel + Neon.<br/>
 `TypeScript` `Express 5` `PostgreSQL` · [Live API](https://eventhive-api-indol.vercel.app/) · [Source](https://github.com/dev-himel-0o0/eventhive-api)
